@@ -1,0 +1,210 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.container{
+    max-width: 1320px;
+    margin: 0 auto;
+}
+.nav-main{
+    padding-top: 7px;
+    padding-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 52px;
+    color: white;
+}
+.nav{
+    background-color: #FF1E1E;
+}
+.nav-1{
+    display: flex;
+    align-items: center;
+}
+.nav-2 {
+    display: flex;
+    align-items: center;
+}
+.nav-1 img{
+    margin-right: 4px;
+}
+.nav-1 span {
+    font-family: "Hind Siliguri", sans-serif;
+}
+.nav-2 span {
+    font-family: "Hind Siliguri", sans-serif;
+}
+.nav-2 img{
+    margin-right: 4px;
+}
+.nav-down{
+    display: flex;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.logo{
+    margin-right: 200px;
+}
+.menu {
+    align-items: center;
+    margin-right: 160px;
+}
+.nav-down .menu ul li a {
+    text-decoration: none;
+    list-style-type: none;
+    text-transform: none;
+    color:#342B27 ;
+    font-size: 18px;
+    line-height: 24px;
+      font-family: "Inter", sans-serif;
+    font-weight: 600;
+}
+.menu ul {
+    display: flex;
+    list-style-type: none;
+    gap:30px ;
+}
+.link{
+    display: flex;
+    gap:16.78px ;
+    display: flex;
+}
+.link i {
+    color: white;
+    width:47px;
+    height:47px ;
+    background-color:#FF1E1E ;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.banner{
+    margin-bottom: 100px;
+}
+.banner-image{
+    background-image: url(/image/Group\ 10721.png);
+    width: 1676px;
+    height: 766px;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+.div-left{
+    padding-top: 193px;
+    padding-bottom: 171px;
+     width: 561px;
+
+}
+.div-left p{
+      font-family: "Trirong", serif;
+    color: #FF7E31;
+    font-size: 42px;
+    line-height: 120%;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.div-left h1{
+      font-family: "Inter", sans-serif;
+    color: #FF7E31;
+    font-size: 92px;
+    line-height: 100%;
+    font-weight: 700;
+    margin-bottom: 100px;
+
+    color: #FFFFFF;
+}
+.btn {
+    display: flex;
+    gap: 20px;
+}
+.btn-1{
+    color: #CF0000; 
+    border-radius: 41.5px;
+   padding: 16px 32px 16px 32px;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+         border: none;
+}
+.btn-2{
+    color: #FFFFFF; 
+    border-radius: 41.5px;
+   padding: 16px 32px 16px 32px;
+    background-color:#FF1E1E ;
+     border: none;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+}
+.project h3{
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 24px;
+    text-align: center;
+    color: #1F1E1E; 
+    margin-bottom: 60px;
+
+}
+.project h3 span{
+      font-family: "Trirong", serif;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 24px;
+    text-align: center;
+    color: #FF1E1E ;
+}
+.card-main{
+    display: flex;
+        justify-content: space-between;
+        margin-bottom: 100px;
+
+}
+
+.card{
+    width: 151px;
+    height: 92px;
+    display: flex; 
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+
+
+}
+.card span{
+      font-family: "Inter", sans-serif;
+    font-weight: 800;
+    font-size: 72px;
+    color: #FF1E1E; 
+    margin-bottom: 16px;
+
+}
+.card p{
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    font-size: 24px;
+    line-height: 24px;
+    color: #000000; 
+
+}
+
+.build{
+    width: 1440px;
+    margin: 0 auto;
+    background-color: #F7FCE7;
+}
+.flex{
+    display: flex;
+    gap: 49px;
+
+}
+.left{
+    width: 643px;
+}
+.right{
+    width: 628px;
+}
