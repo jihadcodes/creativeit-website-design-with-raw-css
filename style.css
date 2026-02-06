@@ -140,26 +140,28 @@
     font-size: 18px;
     line-height: 27px;
 }
-.project h3{
+.project h3, .s-hedding h3 {
     font-family: "Inter", sans-serif;
     font-weight: 700;
     font-size: 48px;
     line-height: 24px;
     text-align: center;
     color: #1F1E1E; 
-    margin-bottom: 60px;
+
 
 }
-.project h3 span{
-      font-family: "Trirong", serif;
+.project h3 span,.s-hedding h3 span{
+    font-family: "Trirong", serif;
     font-weight: 700;
     font-size: 48px;
     line-height: 24px;
+    font-style: italic;
     text-align: center;
     color: #FF1E1E ;
 }
 .card-main{
-    display: flex;
+        margin-top: 60px;
+          display: flex;
         justify-content: space-between;
         margin-bottom: 100px;
 
@@ -195,7 +197,9 @@
 .build{
     width: 1440px;
     margin: 0 auto;
+    border-radius: 24px;
     background-color: #F7FCE7;
+    margin-bottom: 100px;
 }
 .flex{
     display: flex;
@@ -205,6 +209,74 @@
 .left{
     width: 643px;
 }
+.left .p1{
+    /* color: linear-gradient(90deg, #EF473A 0%, #CB2D3E 100%); */
+    color: #EF473A;
+    padding-top: 61px;
+  font-family: "Trirong", serif;
+  font-weight: 700;
+  font-style: italic;
+    font-size: 32px;
+    line-height: 120%;
+}
+.left .p2,.p3{
+    
+    color: #605F62;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 25.9px;
+    letter-spacing: 0.2px;
+
+}
+.btn-new{
+          margin-top: 60px;
+}
+.left h3{
+   
+    color: #342B27;
+    padding-top: 8px;
+    font-family: "Inter", sans-serif;
+  font-weight: 700;
+    font-size: 40px;
+    line-height: 120%;
+    padding-right: 20px;
+    padding-bottom: 30px;
+}
 .right{
     width: 628px;
+}
+.flex{
+    padding: 60px 0px 60px 0px;
+
+}
+
+.btn-3{
+     color: #CF0000; 
+    border-radius: 41.5px;
+   padding: 16px 32px 16px 32px;
+    background-color:#F7FCE7 ;
+     border: 1px solid #EF473A;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+
+}
+
+.services{
+    margin: 0 auto;
+    width: 1200px;
+
+}
+.s-hedding h3{
+    margin-bottom: 32px;
+}
+.s-hedding{
+    width: 925px;
+}
+.p3{
+    text-align: center;
+    padding: 0 54px 0 54px;
+    padding-bottom: 30px;
 }
